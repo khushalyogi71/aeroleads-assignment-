@@ -1,0 +1,7 @@
+source 'https://rubygems.org'
+
+ruby '3.2.0'
+
+gem 'sinatra', '~> 3.0'
+gem 'sqlite3', '~> 1.6'
+gem 'kramdown', '~> 2.4'

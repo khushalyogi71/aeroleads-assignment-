@@ -1,0 +1,24 @@
+# Sample LinkedIn Profile URLs
+# Replace these with actual public LinkedIn profile URLs for testing
+# Note: These are examples - replace with real URLs you have permission to scrape
+
+https://www.linkedin.com/in/williamhgates
+https://www.linkedin.com/in/reidhoffman
+https://www.linkedin.com/in/satyanadella
+https://www.linkedin.com/in/sundarpichai
+https://www.linkedin.com/in/jeffweiner08
+https://www.linkedin.com/in/elonmusk
+https://www.linkedin.com/in/sherylsandberg
+https://www.linkedin.com/in/reidhoffman
+https://www.linkedin.com/in/richardbranson
+https://www.linkedin.com/in/bill-gates
+https://www.linkedin.com/in/satya-nadella-31455155
+https://www.linkedin.com/in/sundar-pichai-44b58b57
+https://www.linkedin.com/in/sheryl-sandberg-70b92428
+https://www.linkedin.com/in/richard-branson-6b20624
+https://www.linkedin.com/in/reid-hoffman-3a29759
+https://www.linkedin.com/in/jeffweiner08
+https://www.linkedin.com/in/oprah
+https://www.linkedin.com/in/tim-cook-7072a24
+https://www.linkedin.com/in/jeff-bezos-9865a57
+https://www.linkedin.com/in/elon-musk-9a925417

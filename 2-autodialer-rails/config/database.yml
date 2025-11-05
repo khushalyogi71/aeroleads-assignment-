@@ -1,0 +1,18 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+development:
+  <<: *default
+  database: autodialer_development
+
+test:
+  <<: *default
+  database: autodialer_test
+
+production:
+  <<: *default
+  database: autodialer_production
+  username: autodialer
+  password: <%= ENV["AUTODIALER_DATABASE_PASSWORD"] %>

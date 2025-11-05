@@ -1,4 +1,4 @@
-# AeroLeads Assignment
+   # AeroLeads Assignment
 
 This repository contains three independent projects demonstrating web scraping, automated calling, and AI content generation capabilities.
 
@@ -297,15 +297,3 @@ This project is for educational purposes. Each project may have its own licensin
    - Change port in application configuration
    - Or stop the process using the port
 
-For project-specific issues, refer to individual project READMEs.
-
-## 📞 Support
-
-For questions about:
-- **LinkedIn Scraper:** See `1-linkedin-scraper/README.md`
-- **Autodialer:** See `2-autodialer-rails/README.md`
-- **Blog Generator:** See `3-ai-blog-generator/README.md`
-
----
-
-**Happy Coding! 🚀**
